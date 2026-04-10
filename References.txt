@@ -1,0 +1,3 @@
+Medium Data: ICDAR2013
+Hard Data: MSRA-TD500
+Easy Data: Code Generated
